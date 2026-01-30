@@ -1,0 +1,10 @@
+{
+  "@context": {"@vocab": "https://schema.org/", "dcterms": "http://purl.org/dc/terms/"},
+  "@type": "DataDownload",
+  "name": "COCONUT: COlleCtion of Open NatUral producTs (v2.0)",
+  "url": "https://zenodo.org/records/13692394",
+  "dateAccessed": "2026-01-29",
+  "dcterms:source": "Zenodo",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "citation": "Sorokina, M., et al. (2021). COCONUT: the COlleCtion of Open NatUral producTs. Journal of Cheminformatics, 13(1), 2."
+}

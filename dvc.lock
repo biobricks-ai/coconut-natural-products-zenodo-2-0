@@ -1,0 +1,32 @@
+schema: '2.0'
+stages:
+  download:
+    cmd: .venv/bin/python stages/01_download.py
+    deps:
+    - path: stages/01_download.py
+      hash: md5
+      md5: 5126829f8c2f885eb25bb679255028b7
+      size: 1543
+    outs:
+    - path: download
+      hash: md5
+      md5: f99d8e739b95d75283dc892735651ade.dir
+      size: 88935618
+      nfiles: 1
+  build:
+    cmd: .venv/bin/python stages/02_build.py
+    deps:
+    - path: download
+      hash: md5
+      md5: 81448a0f9069c32a36d0321ada942008.dir
+      size: 316957337
+      nfiles: 3
+    - path: stages/02_build.py
+      hash: md5
+      md5: 0b5916030fb82134c2bba873f97922fd
+      size: 1682
+    outs:
+    - path: brick/data.parquet
+      hash: md5
+      md5: 4a01bf45ac2d0bebca4bce7399807a52
+      size: 137573181

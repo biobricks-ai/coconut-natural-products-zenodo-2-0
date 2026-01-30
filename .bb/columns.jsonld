@@ -1,0 +1,33 @@
+{
+  "@context": {
+    "@vocab": "https://schema.org/",
+    "cheminf": "http://semanticscience.org/resource/",
+    "obo": "http://purl.obolibrary.org/obo/"
+  },
+  "columns": [
+    {
+      "name": "coconut_id",
+      "@type": "schema:Text",
+      "description": "Unique identifier for the natural product in COCONUT",
+      "dataType": "string"
+    },
+    {
+      "name": "smiles",
+      "@type": "cheminf:CHEMINF_000018",
+      "description": "Canonical SMILES string",
+      "dataType": "string"
+    },
+    {
+      "name": "standard_inchi",
+      "@type": "cheminf:CHEMINF_000113",
+      "description": "Standard InChI string",
+      "dataType": "string"
+    },
+    {
+      "name": "standard_inchi_key",
+      "@type": "cheminf:CHEMINF_000059",
+      "description": "Standard InChI Key",
+      "dataType": "string"
+    }
+  ]
+}
